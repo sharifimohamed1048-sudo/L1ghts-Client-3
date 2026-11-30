@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "l1ghts",
+  "version": "${version}",
+  "name": "L1ghts Client",
+  "description": "HugoSMP Market Intelligence & AI Client (passiv, nur Analyse).",
+  "authors": ["L1ghts"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.l1ghts.client.L1ghtsClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
